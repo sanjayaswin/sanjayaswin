@@ -105,7 +105,10 @@ I enjoy developing innovative applications, solving real-world problems, and con
 </td>
 
 <td width="35%" align="center" valign="middle">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding Animation"/>
+  <img src="./profile.jpg" width="100%" alt="Sanjay M"/>
+  <br/>
+  <h3>Sanjay M</h3>
+  <p>Full Stack Developer | AI Enthusiast</p>
 </td>
 </tr>
 </table>
